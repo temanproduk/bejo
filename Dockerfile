@@ -1,7 +1,7 @@
 ## Build stage
 # Base images are pinned by digest so a build is reproducible; Dependabot (.github/dependabot.yml)
 # proposes updates. The tag is kept for humans — Docker resolves by the digest.
-FROM maven:3.9-eclipse-temurin-25-alpine@sha256:781f1da87cd3d142e66e47cc149c4582a652fb7f574648206d1e956170c0dc90 AS builder
+FROM maven:3.10.0-eclipse-temurin-27-alpine@sha256:54fd3b7b7032df11882c13099c99bbd39fccd65256221d5468fc3d04f6b7d949 AS builder
 WORKDIR /app
 
 # Cache dependencies separately from source: this layer only rebuilds when the POM changes.
